@@ -1,0 +1,8 @@
+# Tuned ByteTrack configuration for urban intersection & multi-lane traffic footage
+tracker_type: bytetrack
+track_high_thresh: 0.30   # First-stage match confidence threshold
+track_low_thresh: 0.15    # Second-stage recovery for temporarily occluded detections
+new_track_thresh: 0.35    # Prevent weak 1-frame noise from spawning new track IDs
+track_buffer: 45          # Keep lost tracks alive ~1.5-3.0s across temporary occlusion
+match_thresh: 0.85        # Slightly broader IoU matching cost ceiling for fast traffic
+fuse_score: True

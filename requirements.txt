@@ -1,0 +1,16 @@
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+pandas>=2.2.0
+pyyaml>=6.0.1
+lapx>=0.5.5
+pytest>=8.0.0
+streamlit>=1.38.0
+plotly>=5.22.0
+uvicorn>=0.30.0
+starlette>=0.38.0
+python-multipart>=0.0.9
+onnxruntime>=1.18.0
+onnxslim>=0.1.30

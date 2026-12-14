@@ -1,0 +1,15 @@
+[
+  "tests/test_core_logic.py::test_adaptive_priority_shift_north_vs_south_scenario_and_decision_log",
+  "tests/test_core_logic.py::test_authoritative_signal_sync_and_cv_simulation_isolation",
+  "tests/test_core_logic.py::test_crowded_approach_and_highway_congestion_not_diluted_to_free_flow",
+  "tests/test_core_logic.py::test_duplicate_count_prevention_and_track_loss_recovery",
+  "tests/test_core_logic.py::test_flow_rate_and_track_loss_spatial_recovery",
+  "tests/test_core_logic.py::test_invalid_video_input_and_rtsp_disconnect_handling",
+  "tests/test_core_logic.py::test_invalid_video_input_handling",
+  "tests/test_core_logic.py::test_queue_estimation_and_congestion_tiers",
+  "tests/test_core_logic.py::test_roi_assignment_and_counting_line_crossings",
+  "tests/test_core_logic.py::test_signal_fsm_transitions_limits_and_mutual_exclusion",
+  "tests/test_core_logic.py::test_signal_starvation_prevention",
+  "tests/test_core_logic.py::test_simulation_reproducibility_and_benchmark_calculations",
+  "tests/test_integration_video.py::test_real_traffic_video_end_to_end_pipeline"
+]

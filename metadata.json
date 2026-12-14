@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Traffic Management System",
+  "description": "Real-time Computer Vision vehicle detection, ByteTrack multi-object tracking, adaptive traffic signal control, and intersection benchmarking dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

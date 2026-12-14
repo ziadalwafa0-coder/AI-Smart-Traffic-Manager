@@ -1,0 +1,51 @@
+# AI Smart Traffic Management System - Configuration
+
+detection:
+  model_path: "models/yolo11n.pt"
+  fallback_model: "models/yolov8n.pt"
+  confidence_threshold: 0.28
+  iou_threshold: 0.45
+  inference_resolution: 640
+  device: "auto" # "auto", "cpu", "cuda"
+  frame_skip: 1 # Process every Nth frame (1 = every frame)
+  target_classes:
+    1: "bicycle"
+    2: "car"
+    3: "motorcycle"
+    5: "bus"
+    7: "truck"
+
+tracking:
+  tracker_config: "config/bytetrack_traffic.yaml"
+  history_length: 30
+  stationary_displacement_px: 8.0
+  stationary_window_frames: 12
+  track_loss_grace_frames: 30
+
+congestion:
+  # Estimated queue length & congestion thresholds (monocular pixel-space estimates, uncalibrated)
+  lane_capacity_vehicles: 8
+  jam_occupancy_ratio: 0.35
+  moderate_density_threshold: 0.25
+  heavy_density_threshold: 0.55
+  severe_density_threshold: 0.80
+  assumed_vehicle_spacing_m: 6.0 # Used ONLY for labeled "Estimated Queue Length (m)"
+
+signal_control:
+  mode: "adaptive" # "adaptive" or "fixed"
+  min_green_sec: 10.0
+  max_green_sec: 60.0
+  yellow_sec: 3.0
+  all_red_sec: 2.0
+  fixed_green_sec: 25.0
+  max_wait_threshold_sec: 75.0
+  demand_weights:
+    vehicle_count: 1.0
+    queue_length: 1.8
+    arrival_rate: 0.8
+    waiting_time: 0.25
+
+video:
+  demo_path: "assets/demo_traffic.mp4"
+  loop_demo: true
+  max_display_width: 960

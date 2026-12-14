@@ -1,0 +1,8 @@
+metric,fixed_time,ai_adaptive,improvement_pct
+Average Wait Time (s),33.05,14.0,57.64
+Max Wait Time (s),93.5,90.0,3.74
+Total Vehicles Served,104.0,140.0,34.62
+Average Queue Length (veh),29.93,12.68,57.63
+Max Queue Length (veh),61.0,27.0,55.74
+Throughput (veh/min),34.67,46.67,34.61
+Simulation Duration (s),180.0,180.0,0.0

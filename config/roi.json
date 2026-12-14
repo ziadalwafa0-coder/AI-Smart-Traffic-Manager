@@ -1,0 +1,63 @@
+{
+  "video_width": 960,
+  "video_height": 540,
+  "description": "Calibrated polygon ROIs and counting lines for bundled demo video (Intersection Pie-IX-Sherbrooke, 960x540)",
+  "approaches": {
+    "North": {
+      "color": "#38BDF8",
+      "polygon": [
+        [410, 210],
+        [740, 210],
+        [740, 292],
+        [410, 292]
+      ],
+      "counting_line": [
+        [575, 212],
+        [575, 290]
+      ],
+      "entry_direction": [-1, 0]
+    },
+    "South": {
+      "color": "#34D399",
+      "polygon": [
+        [275, 295],
+        [740, 295],
+        [740, 530],
+        [275, 530]
+      ],
+      "counting_line": [
+        [310, 395],
+        [715, 395]
+      ],
+      "entry_direction": [0, -1]
+    },
+    "East": {
+      "color": "#FBBF24",
+      "polygon": [
+        [745, 220],
+        [955, 220],
+        [955, 365],
+        [745, 365]
+      ],
+      "counting_line": [
+        [820, 225],
+        [820, 360]
+      ],
+      "entry_direction": [-1, 0]
+    },
+    "West": {
+      "color": "#F472B6",
+      "polygon": [
+        [5, 245],
+        [270, 245],
+        [270, 385],
+        [5, 385]
+      ],
+      "counting_line": [
+        [155, 248],
+        [155, 382]
+      ],
+      "entry_direction": [1, 0]
+    }
+  }
+}
